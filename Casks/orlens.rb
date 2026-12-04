@@ -8,14 +8,13 @@ cask "orlens" do
   homepage "https://github.com/vildibald/orlens"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "orlens.app"
 
   # The app is ad-hoc signed, not notarized, so Gatekeeper would refuse to open it.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/orlens.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/orlens.app"]
   end
 
   zap trash: "~/.orlens"

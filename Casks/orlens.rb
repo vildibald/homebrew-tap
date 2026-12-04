@@ -1,15 +1,13 @@
 cask "orlens" do
-  arch arm: "arm64", intel: "x86_64"
-
   version "0.1.0"
-  sha256 arm:   "0000000000000000000000000000000000000000000000000000000000000000",
-         intel: "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
 
-  url "https://github.com/vildibald/orlens/releases/download/v#{version}/orlens-#{version}-#{arch}.dmg"
+  url "https://github.com/vildibald/orlens/releases/download/v#{version}/orlens-#{version}-arm64.dmg"
   name "orlens"
   desc "Native Kubernetes desktop client built on GPUI"
   homepage "https://github.com/vildibald/orlens"
 
+  depends_on arch: :arm64
   depends_on macos: ">= :monterey"
 
   app "orlens.app"

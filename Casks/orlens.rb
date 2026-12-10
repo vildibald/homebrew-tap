@@ -1,6 +1,6 @@
 cask "orlens" do
-  version "1.1.0"
-  sha256 "275e292aceb2cb88002d1c91e9995440d5e627e06c03530326ee6573db3bd2e7"
+  version "1.1.1"
+  sha256 "778199d9180b16fbfeed4a905e27195a4ff436374923c3e69a597f94643de878"
 
   url "https://github.com/vildibald/orlens/releases/download/v#{version}/orlens-#{version}-arm64.dmg"
   name "orlens"
